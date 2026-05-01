@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Sobre mí</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+
+    <header>
+      <h1>¡Hola! Soy Ariel Zambrana Estrada</h1>
+      <nav>
+        <a href="#sobre-mi">Sobre mí</a> |
+        <a href="#hobbies">Hobbies</a> |
+        <a href="#contacto">Contacto</a> |
+         <a href="#habilidades">Habilidades</a> |
+  <a href="#tareas">Tareas</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <section id="sobre-mi">
+        <h2>¿Quién soy?</h2>
+        <p>Soy esposo de una bella mujer, padre de una hermosa niña.</p>
+        <div class="tarjetas">
+          <div class="tarjeta">🎮 Gaming</div>
+          <div class="tarjeta">🎵 Música</div>
+          <div class="tarjeta">💻 Programar</div>
+        </div>
+      </section>
+
+      <section id="hobbies">
+        <h2>Mis hobbies</h2>
+        <ul>
+          <li>Leer</li>
+          <li>Aprender Habilidades</li>
+          <li>Diseñar y construir</li>
+        </ul>
+      </section>
+
+      <section id="contacto">
+        <h2>Contáctame</h2>
+        <form>
+          <label>Nombre:</label><br>
+          <input type="text" placeholder="Tu nombre"><br><br>
+
+          <label>Email:</label><br>
+          <input type="email" placeholder="Tu email"><br><br>
+
+          <label>Mensaje:</label><br>
+          <textarea placeholder="Escribe tu mensaje"></textarea><br><br>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+
+      <section id="habilidades">
+        <h2>Mis habilidades</h2>
+        <div class="grid-container">
+          <div class="grid-item">
+            <h3>🏗️ HTML</h3>
+            <p>Estructura de páginas web</p>
+          </div>
+          <div class="grid-item">
+            <h3>🎨 CSS</h3>
+            <p>Diseño y animaciones</p>
+          </div>
+          <div class="grid-item">
+            <h3>⚡ JavaScript</h3>
+            <p>Interactividad y lógica</p>
+          </div>
+        </div>
+      </section>
+<section id="tareas">
+        <h2>📝 Mi lista de tareas</h2>
+        <div style="display:flex; gap:10px; margin-bottom:15px;">
+          <input type="text" id="nueva-tarea" placeholder="Escribe una tarea...">
+          <button onclick="agregarTarea()">Agregar</button>
+        </div>
+        <ul id="lista-tareas"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Ariel Zambrana Estrada — Mi primera página web</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
